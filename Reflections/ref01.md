@@ -12,7 +12,7 @@
   While playing the SQL game i had some issues when looking for the correct way to search for information. Especially later on as it got more difficult I needed some help to go further since I am not very familiar with SQL. 
 
 ## How was your interaction with peers/instructors?
-- Very Positive. they were a good assistence when I encountered some hurdeles or did not understand something as clealy. But I still could not understand some parts even after talking about it with my pod.
+- Very Positive. They were a good assistence when I encountered some hurdeles or did not understand something as clealy. But I still could not understand some parts even after talking about it with my pod.
 # Help and extra work
   - Who helped you, gave feedback, was it valuable?
   We helped eachother inside our group hwich I think was valuable but it made it a little more difficult to understand the content 

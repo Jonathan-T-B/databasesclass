@@ -6,4 +6,4 @@
 - **Failure mode an embedded database does not have:** 
 
 ## Concurrency result
-(Which writer waited? What happened to parts_produced?)
+Writer B failed: database is locked

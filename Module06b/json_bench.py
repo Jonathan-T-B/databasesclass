@@ -1,5 +1,4 @@
-# Module06b/json_bench.py — run with:  uv run python Module06b/json_bench.py
-"""A JSON column in SQLite: store flexibly, query precisely, index deliberately."""
+﻿"""A JSON column in SQLite: store flexibly, query precisely, index deliberately."""
 import json
 import sqlite3
 from pathlib import Path
@@ -56,3 +55,6 @@ print("-- now break it: the shorthand is a different expression")
 print(con.execute(
     "EXPLAIN QUERY PLAN SELECT name FROM device "
     "WHERE meta ->> 'vendor' = 'Fanuc'").fetchall())
+
+con.commit()
+con.close()
