@@ -23,8 +23,16 @@ My personal profile and expectations, you can find [here](Module01/README.md#tas
   [Reflection 1](Reflections/ref01.md)
 - [Module 2: Hardware and Basic Electronics](Module02/README.md),
   [Reflection 2](Reflections/ref02.md), [Reflection 3](Reflections/ref03.md)
-- ...
-
+- [Module 3: IoT Introduction](Module03/README.md), 
+  [Reflection 3](Reflections/ref03.md)
+- [Module 4: IoT Introduction](Module04/README.md), 
+  [Reflection 4](Reflections/ref04.md)
+- [Module 5: IoT Introduction](Module05/README.md), 
+  [Reflection 5](Reflections/ref05.md)
+-  [Module 6a: IoT Introduction](Module06a/README.md), 
+  [Reflection 6a](Reflections/ref06a.md)
+-  [Module 6b: IoT Introduction](Module06b/README.md), 
+  [Reflection 6b](Reflections/ref06b.md)
 ## Miscellanious
 
 - [Hardware in my/our possession](Hardware/README.md)
