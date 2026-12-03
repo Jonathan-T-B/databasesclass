@@ -17,7 +17,7 @@ Setting up all the required software
 
 
 ## How was your interaction with peers/instructors?
-I mostly worked alone
+I mostly worked alone so there was only limited interaction with peers. 
 - Help and extra work
   - Who helped you, gave feedback, was it valuable?
 
