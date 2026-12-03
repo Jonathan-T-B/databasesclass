@@ -12,6 +12,8 @@ Setting up all the required software
 
 ## Was there any good/fun “struggling”/exploration?
   Any show stoppers – anything where you should reach out to peers or instructors?
+    I had issues with the folder names calling the folder "Module 02" instead of "Module02" leading to issues with the pathing.
+    I realized the compatibility issue also when working on Module03 since there was some references that did not work as a result.
 
 
 ## How was your interaction with peers/instructors?
